@@ -484,7 +484,7 @@ main {
 
 /* 3D glass cube — faces fly in and assemble while the counter runs */
 .loader-stage {
-  --s: min(44vmin, 300px);
+  --s: min(26vmin, 200px);
   position: relative;
   display: grid;
   place-items: center;
@@ -569,7 +569,7 @@ main {
   padding: 0 0.12em;
   font-family: var(--serif);
   font-style: italic;
-  font-size: calc(var(--s) * 0.3);
+  font-size: calc(var(--s) * 0.34);
   line-height: 1;
   letter-spacing: -0.04em;
   font-variant-numeric: tabular-nums;
