@@ -5,9 +5,9 @@
   --bg: #05060a;
   --bg-2: #0a0c14;
   --ink: #f3efe6;
-  --ink-2: rgba(243, 239, 230, 0.74);
-  --muted: rgba(243, 239, 230, 0.5);
-  --faint: rgba(243, 239, 230, 0.14);
+  --ink-2: rgba(246, 243, 236, 0.9);
+  --muted: rgba(243, 239, 230, 0.7);
+  --faint: rgba(243, 239, 230, 0.2);
   --line: rgba(255, 255, 255, 0.09);
   --line-2: rgba(255, 255, 255, 0.16);
 
@@ -50,7 +50,7 @@ body {
   font-family: var(--sans);
   font-size: 16px;
   line-height: 1.6;
-  font-weight: 400;
+  font-weight: 500;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;

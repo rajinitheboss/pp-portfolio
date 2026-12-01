@@ -1309,3 +1309,128 @@
     padding-bottom: 40px;
   }
 }
+
+/* ==========================================================================
+   Legibility layer — heavier type and a dark halo so copy reads clearly
+   over the particle field
+   ========================================================================== */
+
+/* Instrument Serif ships in a single weight: thicken it with a hairline stroke
+   and give it a soft dark halo so it separates from the particles. */
+.display,
+.hero-name,
+.contact-title,
+.job-company,
+.case-client,
+.edu-school,
+.dim-title,
+.menu li a {
+  -webkit-text-stroke: 0.014em currentColor;
+  paint-order: stroke fill;
+  text-shadow: 0 2px 24px rgba(5, 6, 10, 0.85), 0 0 60px rgba(5, 6, 10, 0.6);
+}
+
+/* body copy */
+.hero-tagline p,
+.manifesto-text {
+  font-weight: 600;
+}
+
+.hero-tagline p,
+.manifesto-text,
+.section-intro,
+.job-summary,
+.hl-text,
+.dim-text,
+.impact-l,
+.case-brief,
+.bento-text,
+.contact-lead,
+.edu-thesis-note,
+.skill-group li,
+.footer {
+  font-weight: 500;
+  text-shadow: 0 1px 18px rgba(5, 6, 10, 0.9);
+}
+
+.manifesto-text {
+  font-weight: 600;
+}
+
+.section-intro,
+.job-summary,
+.case-brief,
+.contact-lead {
+  color: rgba(246, 243, 236, 0.92);
+}
+
+/* headings & labels */
+.job-role,
+.hl-title,
+.bento-role,
+.case-title,
+.edu-degree {
+  font-weight: 700;
+}
+
+.eyebrow,
+.hud,
+.chip,
+.job-meta,
+.job-unit,
+.case-tag,
+.edu-head,
+.edu-loc,
+.edu-sub,
+.bento-top,
+.bento-org,
+.hl-metric-l,
+.hl-index,
+.impact-i,
+.case-stat dt,
+.dim-top,
+.dim-place,
+.hero-fullname,
+.hero-status,
+.hero-build-label,
+.skill-group h4,
+.footer-k,
+.toolkit-hint,
+.cases-note {
+  font-weight: 600;
+}
+
+.hud {
+  color: rgba(243, 239, 230, 0.78);
+  text-shadow: 0 1px 10px rgba(5, 6, 10, 0.95);
+}
+
+.nav-links a {
+  font-weight: 600;
+}
+
+.marquee-item {
+  font-weight: 400;
+}
+
+.marquee-serif {
+  -webkit-text-stroke: 1.2px rgba(243, 239, 230, 0.75);
+}
+
+/* frosted cards get a little more body so text inside stays crisp */
+.glass:not(.case) {
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.018) 42%, rgba(255, 255, 255, 0.01)),
+    rgba(10, 12, 20, 0.62);
+}
+
+/* gradient-clipped text is transparent: a halo would show through and dull it */
+.m-word.is-hl,
+.rotator-word,
+.hl-metric-v,
+.impact-v,
+.bento-stat b,
+.loader-count {
+  text-shadow: none;
+  -webkit-text-stroke: 0;
+}

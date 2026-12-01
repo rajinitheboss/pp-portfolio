@@ -15,7 +15,7 @@ export const scenes = [
   {
     id: 'hero',
     shape: SHAPE.TORUS,
-    x: 1.55, y: 0.05, scale: 1.0, tilt: 0.55, opacity: 1,
+    x: 1.55, y: 0.05, scale: 1.0, tilt: 0.55, opacity: 0.8,
     colors: ['#5ee7ff', '#8b7bff', '#ffb86b'],
     fig: 'T² · triangulated torus',
     note: 'χ = V − E + F = 0',
@@ -23,7 +23,7 @@ export const scenes = [
   {
     id: 'manifesto',
     shape: SHAPE.KNOT,
-    x: 0, y: 0, scale: 1.05, tilt: 0.25, opacity: 0.8,
+    x: 0, y: 0, scale: 1.05, tilt: 0.25, opacity: 0.62,
     colors: ['#8b7bff', '#ff6fa3', '#5ee7ff'],
     fig: 'Trefoil knot (2, 3)',
     note: 'tangled, but never cut',
@@ -31,7 +31,7 @@ export const scenes = [
   {
     id: 'experience',
     shape: SHAPE.NETWORK,
-    x: -1.9, y: 0, scale: 0.95, tilt: 1.3, opacity: 0.75,
+    x: -1.9, y: 0, scale: 0.95, tilt: 1.3, opacity: 0.4,
     colors: ['#5ee7ff', '#6dffc4', '#f4f1ff'],
     fig: 'Agent graph',
     note: '5 layers · 31 nodes · 182 edges',
@@ -39,7 +39,7 @@ export const scenes = [
   {
     id: 'impact',
     shape: SHAPE.LANDSCAPE,
-    x: 0, y: -0.35, scale: 1.05, tilt: 1.15, opacity: 0.85,
+    x: 0, y: -0.35, scale: 1.05, tilt: 1.15, opacity: 0.55,
     colors: ['#5ee7ff', '#ffb86b', '#ff6fa3'],
     fig: 'Threshold landscape',
     note: 'z = f(x, y) · breach above the line',
@@ -47,7 +47,7 @@ export const scenes = [
   {
     id: 'strategy',
     shape: SHAPE.GLOBE,
-    x: 1.9, y: 0, scale: 0.95, tilt: 1.25, opacity: 0.8,
+    x: 1.9, y: 0, scale: 0.95, tilt: 1.25, opacity: 0.5,
     colors: ['#ffb86b', '#ff6fa3', '#5ee7ff'],
     fig: 'Delhi → Hyderabad → London → Seoul',
     note: 'great-circle arcs',
@@ -55,7 +55,7 @@ export const scenes = [
   {
     id: 'education',
     shape: SHAPE.MOBIUS,
-    x: -1.7, y: 0, scale: 1.0, tilt: 0.65, opacity: 0.8,
+    x: -1.7, y: 0, scale: 1.0, tilt: 0.65, opacity: 0.42,
     colors: ['#8b7bff', '#5ee7ff', '#f4f1ff'],
     fig: 'Möbius strip',
     note: 'one side, one edge',
@@ -63,7 +63,7 @@ export const scenes = [
   {
     id: 'leadership',
     shape: SHAPE.GALAXY,
-    x: 0, y: 0, scale: 1.1, tilt: 1.0, opacity: 0.95,
+    x: 0, y: 0, scale: 1.1, tilt: 1.0, opacity: 0.5,
     colors: ['#ff6fa3', '#ffb86b', '#8b7bff'],
     fig: 'Spiral network',
     note: 'three arms, one centre',
@@ -71,7 +71,7 @@ export const scenes = [
   {
     id: 'toolkit',
     shape: SHAPE.CLOUD,
-    x: 0, y: 0, scale: 1.0, tilt: 0.0, opacity: 0.8,
+    x: 0, y: 0, scale: 1.0, tilt: 0.0, opacity: 0.45,
     colors: ['#8b7bff', '#5ee7ff', '#ffb86b'],
     fig: 'Point cloud',
     note: 'unordered, for now',
@@ -79,7 +79,7 @@ export const scenes = [
   {
     id: 'contact',
     shape: SHAPE.TORUS,
-    x: 1.6, y: 0.1, scale: 1.05, tilt: 0.9, opacity: 0.95,
+    x: 1.6, y: 0.1, scale: 1.05, tilt: 0.9, opacity: 0.75,
     colors: ['#ffb86b', '#8b7bff', '#5ee7ff'],
     fig: 'T² · back where we started',
     note: 'every loop closes',

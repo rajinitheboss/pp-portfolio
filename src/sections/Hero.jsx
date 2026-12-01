@@ -8,7 +8,7 @@ function RotatingWord({ words, play }) {
   const [i, setI] = useState(0);
   useEffect(() => {
     if (!play) return undefined;
-    const id = setInterval(() => setI((v) => (v + 1) % words.length), 2600);
+    const id = setInterval(() => setI((v) => (v + 1) % words.length), 3000);
     return () => clearInterval(id);
   }, [play, words.length]);
   return (
@@ -20,7 +20,7 @@ function RotatingWord({ words, play }) {
           initial={{ y: '70%', opacity: 0, filter: 'blur(8px)' }}
           animate={{ y: '0%', opacity: 1, filter: 'blur(0px)' }}
           exit={{ y: '-70%', opacity: 0, filter: 'blur(8px)' }}
-          transition={{ duration: 0.6, ease: EASE }}
+          transition={{ duration: 0.42, ease: EASE }}
         >
           {words[i]}
         </motion.span>
