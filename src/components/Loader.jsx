@@ -10,6 +10,10 @@ const BOOT = [
   { at: 84, text: 'computing χ = V − E + F', ok: '0' },
 ];
 
+// assembled back-to-front so the front face seals the counter inside
+const FACES = ['back', 'bottom', 'left', 'right', 'top', 'front'];
+const FACE_AT = [2, 14, 28, 44, 60, 76];
+
 export default function Loader({ onDone }) {
   const [count, setCount] = useState(0);
   const done = useRef(false);
@@ -54,23 +58,20 @@ export default function Loader({ onDone }) {
       </div>
 
       <div className="loader-center">
-        <svg className="loader-mesh" viewBox="-60 -60 120 120" aria-hidden="true">
-          {[0, 1, 2, 3, 4, 5].map((i) => {
-            const a1 = (i / 6) * Math.PI * 2;
-            const a2 = ((i + 1) / 6) * Math.PI * 2;
-            return (
-              <motion.path
-                key={i}
-                d={`M0 0 L${Math.cos(a1) * 50} ${Math.sin(a1) * 50} L${Math.cos(a2) * 50} ${Math.sin(a2) * 50} Z`}
-                initial={{ pathLength: 0, opacity: 0 }}
-                animate={{ pathLength: 1, opacity: 1 }}
-                transition={{ duration: 1.2, delay: 0.15 + i * 0.22, ease: 'easeInOut' }}
-              />
-            );
-          })}
-        </svg>
-        <div className="loader-count">
-          <span>{String(count).padStart(3, '0')}</span>
+        <div className="loader-stage">
+          <div className="loader-scene">
+            <div className="loader-cube" aria-hidden="true">
+              {FACES.map((f, i) => (
+                <div key={f} className={`cube-face cube-${f}`}>
+                  <div className={`cube-face-in${count >= FACE_AT[i] ? ' is-on' : ''}`} />
+                </div>
+              ))}
+            </div>
+            <div className="loader-count">
+              <span>{String(count).padStart(3, '0')}</span>
+            </div>
+          </div>
+          <div className="loader-floor" aria-hidden="true" />
         </div>
       </div>
 
